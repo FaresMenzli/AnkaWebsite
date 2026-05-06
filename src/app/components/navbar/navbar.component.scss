@@ -1,0 +1,136 @@
+.navbar {
+  flex-direction: column;
+    color: white;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    font-family: white;
+    font-weight: bolder;
+    height: 90px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px 0 rgba(0,0,0,.2);
+    overflow: visible;
+ width: 99vw;
+
+ flex-direction: row;
+    .logo {
+      width: 120px;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      transition: 1s ease-out;
+      li {
+        a {
+          color: white;
+          text-decoration: none;
+
+          &.active {
+            border-bottom: 2px solid orange;
+          }
+
+
+        }
+      }
+    }
+    // .language-selector {
+    //   width: 150px;
+    //   select {
+    //       color: red;
+    //     background-color: white;
+    //     border: 1px solid red;
+    //     padding: 5px 10px;
+    //     font-size: 1rem;
+    //     border-radius: 5px;
+    //     cursor: pointer;
+    //   }
+    // }
+
+  }
+  nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+      padding: 0;
+      margin: 0;
+      font-family: "Inter", Helvetica, sans-serif;
+      justify-content: center;
+
+
+      li {
+        cursor: pointer;
+        position: relative;
+        font-size: 1.1rem;
+        transition: color 0.3s ease;
+
+        &:hover {
+          color: red; // or any accent color
+        }
+
+        &::after {
+          content: "";
+          position: absolute;
+          width: 0%;
+          height: 2px;
+          background-color: orange;
+          bottom: -4px;
+          left: 0;
+          transition: width 0.3s ease;
+        }
+
+        &:hover::after {
+          width: 100%;
+        }
+
+        // Optional: subtle scale effect
+        &:hover {
+          transform: scale(1.15);
+        }
+      }
+    }
+    .logo{
+     margin-top :-15px;
+     transition: 1s ease-out;
+      // margin-left:-10px;
+    }
+    .languageSelectorContainer{
+
+    }
+    .sticky {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 999;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+      background-color: black;
+      height: 30px;
+      transition: 1s ease;
+      overflow: hidden;
+      padding: 1px;
+      .logo{
+        height: 60px;
+        width: 60px;
+        transition: 1s ease;
+
+
+
+      }
+      .nav-links{
+        gap: 3rem;
+        transition: 0.5s ease;
+
+        li {
+          a{
+          font-size: 10px;}
+        }
+
+
+      }
+
+    }
+    .clickable {
+      cursor: pointer;
+    }

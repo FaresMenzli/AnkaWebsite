@@ -1,0 +1,57 @@
+{
+  "navbar": {
+    "home": "Home",
+    "about": "About",
+    "offres": "Our offers",
+    "contact": "Contact us"
+  },
+  "home": {
+    "welcome": "Welcome to Guengla Innovations",
+    "subtitle": "Innovating the Future"
+  },
+  "OFFERS": {
+    "TITLE": "Our Offers",
+    "INTRO": "Explore our development packages designed for your success.",
+    "PACK1": {
+      "TITLE": "Starter Pack",
+      "SUBTITLE": "Perfect for launching your idea",
+      "POINT1": "One landing page (HTML/Angular)",
+      "POINT2": "Responsive design",
+      "POINT3": "Multilingual: Arabic & English",
+      "POINT4": "Deployed on your hosting",
+      "POINT5": "Contact form",
+      "DELIVERY": "Delivered in 5 working days"
+    },
+    "PACK2": {
+      "TITLE": "Business Pack",
+      "SUBTITLE": "For growing your online presence",
+      "POINT1": "Up to 5 pages (HTML/Angular)",
+      "POINT2": "Backend with database (Spring Boot)",
+      "POINT3": "Admin dashboard",
+      "POINT4": "Authentication",
+      "POINT5": "Responsive + Multilingual",
+      "DELIVERY": "Delivered in 10 working days"
+    },
+    "PACK3": {
+      "TITLE": "Pro Pack",
+      "SUBTITLE": "Custom full-stack web & mobile apps",
+      "POINT1": "Advanced features and APIs",
+      "POINT2": "Angular + Spring Boot or React Native",
+      "POINT3": "Deployment & support",
+      "POINT4": "UX/UI design included",
+      "POINT5": "Real-time features (if needed)",
+      "DELIVERY": "Delivery time based on specifications"
+    },
+    "CUSTOM": {
+      "TITLE": "Tailored Project?",
+      "DELIVERY": "We analyze your need and build a custom offer."
+    },
+    "CONTACT": {
+      "TITLE": "Let's talk",
+      "EMAIL": "Email",
+      "PHONE": "Phone",
+      "SOCIAL": "Follow us"
+    },
+    "FOOTER": "© Anka Innovations. We build your digital future."
+  }
+}

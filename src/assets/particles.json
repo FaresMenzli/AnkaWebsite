@@ -1,0 +1,41 @@
+{
+    "particles": {
+      "number": {
+        "value": 50
+      },
+      "color": {
+        "value": "#fc9403"
+      },
+      "shape": {
+        "type": "circle"
+      },
+      "opacity": {
+        "value": 0.8
+      },
+      "size": {
+        "value": 5
+      },
+      "line_linked": {
+        "enable": true,
+        "distance": 150,
+        "color": "#fc9403",
+        "opacity": 0.4,
+        "width": 1
+      },
+      "move": {
+        "enable": true,
+        "speed": 2
+      }
+    },
+    "interactivity": {
+      "detect_on": "canvas",
+      "events": {
+        "onhover": {
+          "enable": true,
+          "mode": "repulse"
+        }
+      }
+    },
+    "retina_detect": true
+  }
+  

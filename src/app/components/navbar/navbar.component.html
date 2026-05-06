@@ -1,0 +1,19 @@
+<nav [class.sticky]="isSticky"  class="ps-0 navbar z-1">
+   <img (click)="scrollToSection('home')" src="./../../../assets/anka-innovations-logo2.png" height="120" class="logo clickable"/>
+    <ul class=" nav-links">
+     
+      <li><a  (click)="scrollToSection('home')" >{{ 'navbar.home' | translate }}</a></li>
+      <li><a routerLink="/about" routerLinkActive="active">{{ 'navbar.about' | translate }}</a></li>
+      <li><a (click)="scrollToSection('offres')">{{ 'navbar.offres' | translate }}</a></li>
+      <li><a routerLink="/contact" routerLinkActive="active">{{ 'navbar.contact' | translate }}</a></li>
+    </ul>
+
+   
+      <div class="languageSelectorContainer"> <div class="language-selector">
+        <select (change)="changeLanguage($event)" aria-label="Select Language">
+          <option value="fr">FR</option>
+          <option value="en">EN</option>
+        </select>
+      </div></div>
+  </nav>
+  
